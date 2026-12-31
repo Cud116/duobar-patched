@@ -1,0 +1,16 @@
+{
+ "id": "com.34306.duobar.dual",
+ "name": "DuoBar (Dual SIM + 5G)",
+ "version": "2.0-beta.2-dual",
+ "description": "DuoBar dual-SIM edition: two rows of signal dots, 5G/4G label, auto-reverts to native icons when expanded",
+ "section": "Status Bar",
+ "only": "bar",
+ "prefs": [
+  {"key": "showPercent", "title": "Show Battery Percentage", "kind": "switch", "default": true},
+  {"key": "scale", "title": "Scale (%)", "kind": "slider", "default": 100, "min": 50, "max": 180, "step": 5},
+  {"key": "colorMode", "title": "Color Mode", "kind": "choice", "default": "Adaptive", "options": ["Adaptive", "White", "Black"]},
+  {"key": "offsetX", "title": "Horizontal Offset", "kind": "slider", "default": 0, "min": -40, "max": 40, "step": 1},
+  {"key": "offsetY", "title": "Vertical Offset", "kind": "slider", "default": 0, "min": -20, "max": 20, "step": 1}
+ ],
+ "script": "PLACEHOLDER_SCRIPT"
+}
