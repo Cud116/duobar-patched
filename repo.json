@@ -3,15 +3,15 @@
  "description": "DuoBar desktop-only: battery ring + Wi-Fi + signal dots, native status bar elsewhere",
  "packages": [
   {
-   "id": "com.34306.duobar.dual",
-   "name": "DuoBar (Desktop Only)",
-   "version": "2.0-beta.6-dual",
-   "author": "34306 / patched",
-   "description": "Only on the Home Screen: battery ring + Wi-Fi + signal dots (auto single/dual row, all sizes proportional to the ring). Apps, Control Center and the inner screen keep the native status bar with 5G/5G UC/LTE.",
+   "id": "com.potato.duobar.dots",
+   "name": "DuoBar Dots",
+   "version": "1.0.0",
+   "author": "patched",
+   "description": "Home Screen only: battery ring + Wi-Fi + signal dots (single or dual row). No percentage number, no 5G label, no signal bars. Apps / Control Center / inner screen keep the native status bar.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.34306.duobar-2.0-beta.6-dual.json",
-   "sha256": "3c6b90a65b68f861f09dd98e37d3aae8b169328c255c68f0d1d315f50261610c"
+   "file": "packages/com.potato.duobar.dots-1.0.0.json",
+   "sha256": "afbc618ba9a271f33d623854fb74f5ca8e453b1424e47f28dc2dc35bed2dae4b"
   }
  ]
 }
