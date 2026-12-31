@@ -1,17 +1,17 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar: Wi-Fi/5G switch edition, colour follows system appearance",
+ "description": "DuoBar: Wi-Fi/5G switch edition, real network type from status bar",
  "packages": [
   {
    "id": "com.potato.duobar.wifi5g",
    "name": "DuoBar (Wi-Fi / 5G)",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "author": "34306 / patched",
-   "description": "Wi-Fi on -> Wi-Fi fan; Wi-Fi off -> 5G/LTE text centred in the ring (0.95r). Colour follows the system light/dark appearance. Control Center keeps the native status bar.",
+   "description": "Wi-Fi on -> Wi-Fi fan; Wi-Fi off -> shows the actual network type (5G/4G/3G/LTE) read from the status bar, centred in the ring. Colour follows the system appearance. Control Center keeps the native status bar.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.potato.duobar.wifi5g-1.0.8.json",
-   "sha256": "99af8d76bd45447705dd0711e2050976970af667ed977b086e0d02654e4bb3fa"
+   "file": "packages/com.potato.duobar.wifi5g-1.0.9.json",
+   "sha256": "097eaef0db75627474c4285ab095383c727f39f354cb4ac9b9c1ef0aa70f0de6"
   }
  ]
 }
