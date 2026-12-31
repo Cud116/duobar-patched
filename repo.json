@@ -1,28 +1,17 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar with dual-SIM signal dots (no 5G text on outer ring)",
+ "description": "DuoBar desktop-only: battery ring + Wi-Fi + signal dots, native status bar elsewhere",
  "packages": [
   {
    "id": "com.34306.duobar.dual",
-   "name": "DuoBar (Dual SIM)",
-   "version": "2.0-beta.3-dual",
+   "name": "DuoBar (Desktop Only)",
+   "version": "2.0-beta.6-dual",
    "author": "34306 / patched",
-   "description": "Outer screen: battery ring + Wi-Fi + signal dots (single or dual row). Expanded screen: reverts to native status bar which shows 5G / 5G UC / LTE itself.",
+   "description": "Only on the Home Screen: battery ring + Wi-Fi + signal dots (auto single/dual row, all sizes proportional to the ring). Apps, Control Center and the inner screen keep the native status bar with 5G/5G UC/LTE.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.34306.duobar-2.0-beta.3-dual.json",
-   "sha256": "44d2293f23830c998a22b8ad41bdc5633973cbd75ccc6de094e610beeed4568f"
-  },
-  {
-   "id": "com.34306.duobar.patched",
-   "name": "DuoBar (5G Fix)",
-   "version": "2.0-beta.1-patched",
-   "author": "34306 / patched",
-   "description": "Single-SIM variant: standard signal bars instead of dots.",
-   "section": "Status Bar",
-   "only": "bar",
-   "file": "packages/com.34306.duobar-2.0-beta.1-patched.json",
-   "sha256": "aaadbf07f2ec16a1ffa33c4ef93336fc2a20eb73d50dee01cdaf5e3642520cbc"
+   "file": "packages/com.34306.duobar-2.0-beta.6-dual.json",
+   "sha256": "3c6b90a65b68f861f09dd98e37d3aae8b169328c255c68f0d1d315f50261610c"
   }
  ]
 }
