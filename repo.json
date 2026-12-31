@@ -1,0 +1,17 @@
+{
+ "name": "DuoBar Patched Repo",
+ "description": "DuoBar with standard signal bars + 5G/4G network label (local patch)",
+ "packages": [
+  {
+   "id": "com.34306.duobar.patched",
+   "name": "DuoBar (5G Fix)",
+   "version": "2.0-beta.1-patched",
+   "author": "34306 / patched",
+   "description": "DuoBar patched: standard signal bars instead of dots, plus a 5G/4G/LTE network label above the bars.",
+   "section": "Status Bar",
+   "only": "bar",
+   "file": "packages/com.34306.duobar-2.0-beta.1-patched.json",
+   "sha256": "9f683be3ce49bad44d3b70ac2911b102cb4e44d0ab0c937d5e63ee34c1749c92"
+  }
+ ]
+}
