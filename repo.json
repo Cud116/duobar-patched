@@ -1,17 +1,17 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar: Wi-Fi / 5G switch edition (5G text centred in the ring, 0.95r)",
+ "description": "DuoBar: Wi-Fi / 5G switch edition (Control Center keeps native status bar)",
  "packages": [
   {
    "id": "com.potato.duobar.wifi5g",
    "name": "DuoBar (Wi-Fi / 5G)",
-   "version": "1.0.6",
+   "version": "1.0.7",
    "author": "34306 / patched",
-   "description": "Original DuoBar layout. Wi-Fi on -> Wi-Fi fan. Wi-Fi off -> 5G/LTE text centred in the ring, font size 0.95 x ring radius.",
+   "description": "Original DuoBar layout. Wi-Fi on -> Wi-Fi fan. Wi-Fi off -> 5G/LTE text centred in the ring. Control Center / Notification Center use the native status bar.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.potato.duobar.wifi5g-1.0.6.json",
-   "sha256": "af6f1ba4f408146280d51637b76b54b8dd24b9adc1df0592a6dc3327fda3739a"
+   "file": "packages/com.potato.duobar.wifi5g-1.0.7.json",
+   "sha256": "a4b7c1c7a4bd0348e5a26a848e02a916788ef3210e8f0b7a3a6cbf8e135fe1d3"
   }
  ]
 }
