@@ -1,17 +1,17 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar desktop-only: battery ring + Wi-Fi + signal dots, native status bar elsewhere",
+ "description": "DuoBar: Wi-Fi / 5G switch edition (original layout, 5G text when Wi-Fi is off)",
  "packages": [
   {
-   "id": "com.potato.duobar.dots",
-   "name": "DuoBar Dots",
-   "version": "1.0.0",
-   "author": "patched",
-   "description": "Home Screen only: battery ring + Wi-Fi + signal dots (single or dual row). No percentage number, no 5G label, no signal bars. Apps / Control Center / inner screen keep the native status bar.",
+   "id": "com.potato.duobar.wifi5g",
+   "name": "DuoBar (Wi-Fi / 5G)",
+   "version": "1.0.1",
+   "author": "34306 / patched",
+   "description": "Original DuoBar layout. When Wi-Fi is on it shows the Wi-Fi fan; when Wi-Fi is off the ring centre shows 5G / LTE instead of nothing.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.potato.duobar.dots-1.0.0.json",
-   "sha256": "afbc618ba9a271f33d623854fb74f5ca8e453b1424e47f28dc2dc35bed2dae4b"
+   "file": "packages/com.potato.duobar.wifi5g-1.0.1.json",
+   "sha256": "de487dfd56b7896e66bdfd4ed44138a8c661e26d13017df60789f825731aeba1"
   }
  ]
 }
