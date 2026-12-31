@@ -5,13 +5,13 @@
   {
    "id": "com.potato.duobar.wifi5g",
    "name": "DuoBar (Wi-Fi / 5G)",
-   "version": "1.0.9",
+   "version": "1.0.10",
    "author": "34306 / patched",
-   "description": "Wi-Fi on -> Wi-Fi fan; Wi-Fi off -> shows the actual network type (5G/4G/3G/LTE) read from the status bar, centred in the ring. Colour follows the system appearance. Control Center keeps the native status bar.",
+   "description": "Wi-Fi on -> Wi-Fi fan; Wi-Fi off -> network type (5G/4G/3G/LTE) read from the status bar text, centred in the ring. Colour follows the system appearance. Control Center keeps the native status bar.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.potato.duobar.wifi5g-1.0.9.json",
-   "sha256": "097eaef0db75627474c4285ab095383c727f39f354cb4ac9b9c1ef0aa70f0de6"
+   "file": "packages/com.potato.duobar.wifi5g-1.0.10.json",
+   "sha256": "b2c7645c6489493242fddec03245a7b24616fffdb60f041d8b755b1865343761"
   }
  ]
 }
