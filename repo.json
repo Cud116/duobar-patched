@@ -1,13 +1,24 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar with standard signal bars + 5G/4G network label (local patch)",
+ "description": "DuoBar with dual-SIM signal dots (no 5G text on outer ring)",
  "packages": [
+  {
+   "id": "com.34306.duobar.dual",
+   "name": "DuoBar (Dual SIM)",
+   "version": "2.0-beta.3-dual",
+   "author": "34306 / patched",
+   "description": "Outer screen: battery ring + Wi-Fi + signal dots (single or dual row). Expanded screen: reverts to native status bar which shows 5G / 5G UC / LTE itself.",
+   "section": "Status Bar",
+   "only": "bar",
+   "file": "packages/com.34306.duobar-2.0-beta.3-dual.json",
+   "sha256": "44d2293f23830c998a22b8ad41bdc5633973cbd75ccc6de094e610beeed4568f"
+  },
   {
    "id": "com.34306.duobar.patched",
    "name": "DuoBar (5G Fix)",
    "version": "2.0-beta.1-patched",
    "author": "34306 / patched",
-   "description": "DuoBar patched: standard signal bars instead of dots, plus a 5G/4G/LTE network label above the bars.",
+   "description": "Single-SIM variant: standard signal bars instead of dots.",
    "section": "Status Bar",
    "only": "bar",
    "file": "packages/com.34306.duobar-2.0-beta.1-patched.json",
