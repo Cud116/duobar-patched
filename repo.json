@@ -1,6 +1,6 @@
 {
  "name": "DuoBar Patched Repo",
- "description": "DuoBar: Wi-Fi/5G switch edition, real network type from status bar",
+ "description": "DuoBar (Wi-Fi/5G) + ClearDock (Transparent)",
  "packages": [
   {
    "id": "com.potato.duobar.wifi5g",
@@ -12,6 +12,16 @@
    "only": "bar",
    "file": "packages/com.potato.duobar.wifi5g-1.0.10.json",
    "sha256": "b2c7645c6489493242fddec03245a7b24616fffdb60f041d8b755b1865343761"
+  },
+  {
+   "id": "com.potato.cleardock.transparent",
+   "name": "ClearDock (Transparent)",
+   "version": "1.1",
+   "author": "34306 / patched",
+   "description": "Removes the dock glass, the shadow, and the platter background colour so the dock is fully transparent and shows the wallpaper.",
+   "section": "Dock",
+   "file": "packages/com.potato.cleardock.transparent-1.1.json",
+   "sha256": "604f2147816992d8228d025f57f5eb4e63f3f6eb00475509b84ee20cbdc29d9c"
   }
  ]
 }
